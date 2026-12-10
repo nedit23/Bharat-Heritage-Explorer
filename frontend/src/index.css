@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FAF6EE;
+    color: #3B2818;
+    font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: Georgia, Cambria, 'Times New Roman', Times, serif;
+  }
+}
+
+.leaflet-container {
+  font-family: Inter, system-ui, sans-serif;
+  z-index: 1;
+}
+
+.heritage-card {
+  @apply bg-ivory-50 border border-sandstone-300/80 rounded-xl shadow-sm transition-shadow duration-200 hover:shadow-md;
+}
+
+.heritage-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg bg-heritage-brown px-4 py-2.5 text-sm font-medium text-ivory-50 transition-colors hover:bg-heritage-dark disabled:opacity-50;
+}
+
+.heritage-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg border border-sandstone-400 bg-ivory-50 px-4 py-2.5 text-sm font-medium text-heritage-brown transition-colors hover:bg-sandstone-100 disabled:opacity-50;
+}
